@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-08T20:50:02.954105+08:00",
-  "count": 10528,
+  "lastUpdate": "2026-12-09T00:05:14.356174+08:00",
+  "count": 10531,
   "funds": [
     {
       "fundCode": "DIE02",
@@ -39193,6 +39193,39 @@
       "region": "境內",
       "currency": "TWD",
       "latestNav": "28.3",
+      "navDate": "20261207"
+    },
+    {
+      "fundCode": "DDM02",
+      "fundName": "德銀遠東DWS台灣貨幣市場基金",
+      "isinCode": "T4002Y",
+      "company": "德銀遠東投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "12.5397",
+      "navDate": "20261208"
+    },
+    {
+      "fundCode": "DDO01",
+      "fundName": "德銀遠東DWS台灣旗艦基金",
+      "isinCode": "T4001Y",
+      "company": "德銀遠東投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "101.25",
+      "navDate": "20261208"
+    },
+    {
+      "fundCode": "DIO06",
+      "fundName": "德銀遠東DWS全球原物料能源基金",
+      "isinCode": "T4006Y",
+      "company": "德銀遠東投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "34.29",
       "navDate": "20261207"
     },
     {
