@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09T22:16:52.772870+08:00",
+  "lastUpdate": "2026-12-10T02:34:58.103305+08:00",
   "count": 10532,
   "funds": [
     {
@@ -115697,7 +115697,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "33.510000",
+      "latestNav": "34.340000",
       "navDate": ""
     },
     {
@@ -115708,18 +115708,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "21.560000",
-      "navDate": ""
-    },
-    {
-      "fundCode": "00715L",
-      "fundName": "街口標普高盛布蘭特原油ER單日正向2倍指數股票型期貨信託基金",
-      "isinCode": "",
-      "company": "",
-      "type": "期信基金",
-      "region": "境外",
-      "currency": "TWD",
-      "latestNav": "61.450000",
+      "latestNav": "22.280000",
       "navDate": ""
     },
     {
@@ -115730,7 +115719,18 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "33.400000",
+      "latestNav": "32.820000",
+      "navDate": ""
+    },
+    {
+      "fundCode": "00715L",
+      "fundName": "街口標普高盛布蘭特原油ER單日正向2倍指數股票型期貨信託基金",
+      "isinCode": "",
+      "company": "",
+      "type": "期信基金",
+      "region": "境外",
+      "currency": "TWD",
+      "latestNav": "59.970000",
       "navDate": ""
     },
     {
@@ -115741,7 +115741,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "16.720000",
+      "latestNav": "16.360000",
       "navDate": ""
     },
     {
@@ -115752,7 +115752,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "42.160000",
+      "latestNav": "41.300000",
       "navDate": ""
     },
     {
@@ -115763,7 +115763,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "30.520000",
+      "latestNav": "30.240000",
       "navDate": ""
     },
     {
@@ -115774,7 +115774,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "10.970000",
+      "latestNav": "11.080000",
       "navDate": ""
     },
     {
@@ -115785,7 +115785,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "21.130000",
+      "latestNav": "21.250000",
       "navDate": ""
     },
     {
@@ -115796,7 +115796,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "22.600000",
+      "latestNav": "22.870000",
       "navDate": ""
     },
     {
@@ -115807,7 +115807,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "14.900000",
+      "latestNav": "14.810000",
       "navDate": ""
     },
     {
@@ -115818,7 +115818,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "19.140000",
+      "latestNav": "18.880000",
       "navDate": ""
     },
     {
@@ -115829,7 +115829,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "32.370000",
+      "latestNav": "32.590000",
       "navDate": ""
     },
     {
@@ -115840,7 +115840,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "69.140000",
+      "latestNav": "66.320000",
       "navDate": ""
     },
     {
@@ -115851,7 +115851,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "41.620000",
+      "latestNav": "40.480000",
       "navDate": ""
     }
   ]
