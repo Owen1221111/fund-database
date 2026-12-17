@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-17T06:00:44.438606+08:00",
+  "lastUpdate": "2026-12-17T16:03:59.323863+08:00",
   "count": 10538,
   "funds": [
     {
@@ -35463,8 +35463,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.24",
-      "navDate": "20261215"
+      "latestNav": "8.49",
+      "navDate": "20261216"
     },
     {
       "fundCode": "DIA02",
@@ -35474,8 +35474,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "6.58",
-      "navDate": "20261215"
+      "latestNav": "6.79",
+      "navDate": "20261216"
     },
     {
       "fundCode": "DIO56",
