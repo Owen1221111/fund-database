@@ -1,414 +1,7 @@
 {
-  "lastUpdate": "2026-12-19T18:24:19.379566+08:00",
-  "count": 6068,
+  "lastUpdate": "2026-12-20T02:03:11.906877+08:00",
+  "count": 6031,
   "funds": [
-    {
-      "fundCode": "DIM01",
-      "fundName": "兆豐人民幣貨幣市場基金",
-      "isinCode": "T0118Y",
-      "company": "兆豐投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "CNY",
-      "latestNav": "13.729",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIM03",
-      "fundName": "兆豐美元貨幣市場基金(新台幣)",
-      "isinCode": "T0123A",
-      "company": "兆豐投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "13.2698",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIM04",
-      "fundName": "兆豐美元貨幣市場基金(美元)",
-      "isinCode": "T0123B",
-      "company": "兆豐投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "USD",
-      "latestNav": "12.9151",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE06",
-      "fundName": "元大標智滬深300基金",
-      "isinCode": "0061",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "22.29",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE07",
-      "fundName": "元大上證50基金",
-      "isinCode": "006206",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "37.6",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE02",
-      "fundName": "元大滬深300單日反向1倍基金",
-      "isinCode": "00638R",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "7.52",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE01",
-      "fundName": "元大滬深300單日正向2倍基金",
-      "isinCode": "00637L",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "16.39",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIM03",
-      "fundName": "元大美元貨幣市場基金-新台幣",
-      "isinCode": "T05A1A",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "12.7375",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIM04",
-      "fundName": "元大美元貨幣市場基金-美元",
-      "isinCode": "T05A1B",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "USD",
-      "latestNav": "12.8363",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE09",
-      "fundName": "元大日經225基金",
-      "isinCode": "00661",
-      "company": "元大投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "78.55",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE06",
-      "fundName": "富邦上証180基金",
-      "isinCode": "006205",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "39.25",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE01",
-      "fundName": "富邦中國ETF傘型基金之富邦上証180單日正向兩倍基金",
-      "isinCode": "00633L",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "39.15",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE02",
-      "fundName": "富邦中國ETF傘型基金之富邦上証180單日反向一倍基金",
-      "isinCode": "00634R",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "3.48",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE07",
-      "fundName": "富邦深証100基金",
-      "isinCode": "00639",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "12.99",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE03",
-      "fundName": "富邦日本ETF傘型基金之富邦日本東証單日正向兩倍基金",
-      "isinCode": "00640L",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "94.13",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE04",
-      "fundName": "富邦日本ETF傘型基金之富邦日本東証單日反向一倍基金",
-      "isinCode": "00641R",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "3.85",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE05",
-      "fundName": "富邦日本東証基金",
-      "isinCode": "00645",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "54.6",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE13",
-      "fundName": "富邦恒生國企ETF傘型基金之富邦恒生國企單日反向一倍基金",
-      "isinCode": "00666R",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "10.14",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE12",
-      "fundName": "富邦恒生國企ETF傘型基金之富邦恒生國企單日正向兩倍基金",
-      "isinCode": "00665L",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "7.6",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE21",
-      "fundName": "富邦恒生國企ETF基金",
-      "isinCode": "00700",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "16.27",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE29",
-      "fundName": "富邦多元收益ⅡETF傘型基金之富邦中國中証中小500ETF基金",
-      "isinCode": "00783",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "24.54",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE36",
-      "fundName": "富邦富時越南ETF基金",
-      "isinCode": "00885",
-      "company": "富邦投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "16.9",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE01",
-      "fundName": "群益深証中小100基金",
-      "isinCode": "00643",
-      "company": "群益投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "15.24",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE01",
-      "fundName": "復華滬深300 A股基金",
-      "isinCode": "006207",
-      "company": "復華投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "29.46",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE03",
-      "fundName": "復華恒生單日正向二倍基金",
-      "isinCode": "00650L",
-      "company": "復華投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "13.14",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE04",
-      "fundName": "復華恒生單日反向一倍基金",
-      "isinCode": "00651R",
-      "company": "復華投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "5.95",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE18",
-      "fundName": "復華中國5G通信ETF基金",
-      "isinCode": "00877",
-      "company": "復華投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "24.33",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE20",
-      "fundName": "復華日本護城河優勢龍頭企業ETF基金",
-      "isinCode": "00949",
-      "company": "復華投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "19.16",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE03",
-      "fundName": "野村美日ETF傘型基金之日本價值動能高息ETF基金",
-      "isinCode": "00972",
-      "company": "野村投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "21.72",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE04",
-      "fundName": "野村日本東證ETF基金",
-      "isinCode": "009812",
-      "company": "野村投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "12.49",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE07",
-      "fundName": "野村亞洲傘型基金之韓國科技30 ETF基金",
-      "isinCode": "009833",
-      "company": "野村投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "10.29",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE39",
-      "fundName": "國泰大和日本不動產收息ETF基金",
-      "isinCode": "009817",
-      "company": "國泰投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "8.58",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE01",
-      "fundName": "國泰富時中國A50基金",
-      "isinCode": "00636",
-      "company": "國泰投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "25.11",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE03",
-      "fundName": "國泰A50傘型基金之富時中國A50單日反向1倍基金",
-      "isinCode": "00656R",
-      "company": "國泰投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "6.64",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE02",
-      "fundName": "國泰A50傘型基金之富時中國A50單日正向2倍基金",
-      "isinCode": "00655L",
-      "company": "國泰投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "27.17",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE04",
-      "fundName": "國泰日本ETF傘型基金之日經225基金",
-      "isinCode": "00657",
-      "company": "國泰投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "71.9",
-      "navDate": "20261218"
-    },
-    {
-      "fundCode": "DIE19",
-      "fundName": "國泰趨勢ETF傘型基金之臺韓科技基金",
-      "isinCode": "00735",
-      "company": "國泰投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "81.88",
-      "navDate": "20261218"
-    },
     {
       "fundCode": "000AMEEBEI",
       "fundName": "天利(盧森堡)-歐洲策略債券基金(歐元)",
@@ -66593,7 +66186,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "32.550000",
+      "latestNav": "32.520000",
       "navDate": ""
     },
     {
@@ -66604,7 +66197,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "21.910000",
+      "latestNav": "22.150000",
       "navDate": ""
     },
     {
@@ -66615,7 +66208,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "59.860000",
+      "latestNav": "60.520000",
       "navDate": ""
     },
     {
@@ -66626,7 +66219,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "29.600000",
+      "latestNav": "28.820000",
       "navDate": ""
     },
     {
@@ -66637,7 +66230,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "14.980000",
+      "latestNav": "14.330000",
       "navDate": ""
     },
     {
@@ -66648,7 +66241,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "37.770000",
+      "latestNav": "36.030000",
       "navDate": ""
     },
     {
@@ -66659,7 +66252,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "29.370000",
+      "latestNav": "29.720000",
       "navDate": ""
     },
     {
@@ -66670,7 +66263,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "11.390000",
+      "latestNav": "11.260000",
       "navDate": ""
     },
     {
@@ -66681,7 +66274,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "21.620000",
+      "latestNav": "21.600000",
       "navDate": ""
     },
     {
@@ -66692,7 +66285,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "23.640000",
+      "latestNav": "23.600000",
       "navDate": ""
     },
     {
@@ -66703,7 +66296,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "14.560000",
+      "latestNav": "14.580000",
       "navDate": ""
     },
     {
@@ -66714,7 +66307,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "18.630000",
+      "latestNav": "18.920000",
       "navDate": ""
     },
     {
@@ -66725,7 +66318,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "32.820000",
+      "latestNav": "32.570000",
       "navDate": ""
     },
     {
@@ -66736,7 +66329,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "55.340000",
+      "latestNav": "50.200000",
       "navDate": ""
     },
     {
@@ -66747,7 +66340,7 @@
       "type": "期信基金",
       "region": "境外",
       "currency": "TWD",
-      "latestNav": "35.010000",
+      "latestNav": "32.420000",
       "navDate": ""
     }
   ]
