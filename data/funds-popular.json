@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-23T04:10:23.183236+08:00",
+  "lastUpdate": "2026-12-23T16:20:50.681131+08:00",
   "count": 100,
   "funds": [
     {
@@ -619,6 +619,61 @@
       "navDate": "20261222"
     },
     {
+      "fundCode": "DIE09",
+      "fundName": "永豐15年期以上ESG投資等級美元銀行債ETF基金",
+      "isinCode": "00958B",
+      "company": "永豐投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "9.0617",
+      "navDate": "20261221"
+    },
+    {
+      "fundCode": "DIOB5",
+      "fundName": "永豐三至六年機動到期成熟市場優先順位投資級債券基金-新台幣累積類型",
+      "isinCode": "T25D9A",
+      "company": "永豐投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "10.7272",
+      "navDate": "20261221"
+    },
+    {
+      "fundCode": "DIOB6",
+      "fundName": "永豐三至六年機動到期成熟市場優先順位投資級債券基金-新台幣季配類型",
+      "isinCode": "T25D9B",
+      "company": "永豐投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "10.0204",
+      "navDate": "20261221"
+    },
+    {
+      "fundCode": "DIOB7",
+      "fundName": "永豐三至六年機動到期成熟市場優先順位投資級債券基金-美元累積類型",
+      "isinCode": "T25D9C",
+      "company": "永豐投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "USD",
+      "latestNav": "10.5363",
+      "navDate": "20261221"
+    },
+    {
+      "fundCode": "DIOB8",
+      "fundName": "永豐三至六年機動到期成熟市場優先順位投資級債券基金-美元季配類型",
+      "isinCode": "T25D9D",
+      "company": "永豐投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "USD",
+      "latestNav": "9.8353",
+      "navDate": "20261221"
+    },
+    {
       "fundCode": "DIOC1",
       "fundName": "第一金量化日本基金-新臺幣",
       "isinCode": "T0366A",
@@ -1045,61 +1100,6 @@
       "region": "境內",
       "currency": "TWD",
       "latestNav": "12.74",
-      "navDate": "20261221"
-    },
-    {
-      "fundCode": "DIOF5",
-      "fundName": "安聯AI收益成長多重資產基金-HB類型(月配息)-新臺幣(避險)",
-      "isinCode": "T3640E",
-      "company": "安聯投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "10.73",
-      "navDate": "20261221"
-    },
-    {
-      "fundCode": "AB02X",
-      "fundName": "安本標準 — 全方位中國可持續股票基金 X 累積 美元",
-      "isinCode": "LU0837970705",
-      "company": "ABRDN INVESTMENTS LUXEMBOURG S.A.",
-      "type": "境外基金",
-      "region": "境外",
-      "currency": "USD",
-      "latestNav": "10.990900",
-      "navDate": "20261221"
-    },
-    {
-      "fundCode": "AECHINESE",
-      "fundName": "安本標準 — 全方位中國可持續股票基金 A 累積 美元",
-      "isinCode": "LU0231483743",
-      "company": "ABRDN INVESTMENTS LUXEMBOURG S.A.",
-      "type": "境外基金",
-      "region": "境外",
-      "currency": "USD",
-      "latestNav": "23.520000",
-      "navDate": "20261221"
-    },
-    {
-      "fundCode": "IE0000442V77",
-      "fundName": "PIMCO收益增長基金-M級類別(歐元避險)(月收息強化股份)",
-      "isinCode": "IE0000442V77",
-      "company": "PIMCO GLOBAL ADVISORS (IRELAND) LIMITED",
-      "type": "境外基金",
-      "region": "境外",
-      "currency": "EUR",
-      "latestNav": "10.770000",
-      "navDate": "20261221"
-    },
-    {
-      "fundCode": "IE0002GOY871",
-      "fundName": "PIMCO收益增長基金-M級類別(瑞士法郎避險)(月收息強化股份)",
-      "isinCode": "IE0002GOY871",
-      "company": "PIMCO GLOBAL ADVISORS (IRELAND) LIMITED",
-      "type": "境外基金",
-      "region": "境外",
-      "currency": "CHF",
-      "latestNav": "10.430000",
       "navDate": "20261221"
     }
   ]
