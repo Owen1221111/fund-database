@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-24T03:46:03.159688+08:00",
-  "count": 10531,
+  "lastUpdate": "2026-12-24T16:19:07.928858+08:00",
+  "count": 10532,
   "funds": [
     {
       "fundCode": "DIE02",
@@ -9548,6 +9548,17 @@
       "region": "境內",
       "currency": "CNY",
       "latestNav": "14.3287",
+      "navDate": "20261222"
+    },
+    {
+      "fundCode": "DIO41",
+      "fundName": "統一全球動態多重資產基金-TISA類型",
+      "isinCode": "42539805G",
+      "company": "統一投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "USD",
+      "latestNav": "-",
       "navDate": "20261222"
     },
     {
@@ -35408,8 +35419,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.92",
-      "navDate": "20261222"
+      "latestNav": "8.99",
+      "navDate": "20261223"
     },
     {
       "fundCode": "DIA02",
@@ -35419,8 +35430,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "6.96",
-      "navDate": "20261222"
+      "latestNav": "6.66",
+      "navDate": "20261223"
     },
     {
       "fundCode": "DIO56",
