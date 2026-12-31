@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31T16:58:08.256963+08:00",
+  "lastUpdate": "2026-12-31T20:48:04.474856+08:00",
   "count": 100,
   "funds": [
     {
@@ -10,8 +10,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "25.02",
-      "navDate": "20261229"
+      "latestNav": "25.09",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE32",
@@ -21,8 +21,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.0092",
-      "navDate": "20261229"
+      "latestNav": "9.0009",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE34",
@@ -32,8 +32,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.0826",
-      "navDate": "20261229"
+      "latestNav": "8.0203",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE33",
@@ -43,8 +43,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.988",
-      "navDate": "20261229"
+      "latestNav": "8.9758",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOD1",
@@ -54,8 +54,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.51",
-      "navDate": "20261229"
+      "latestNav": "11.54",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDE13",
@@ -65,8 +65,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "16.04",
-      "navDate": "20261230"
+      "latestNav": "15.94",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DDE14",
@@ -76,8 +76,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "15.56",
-      "navDate": "20261230"
+      "latestNav": "15.46",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIOC6",
@@ -87,8 +87,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.685",
-      "navDate": "20261229"
+      "latestNav": "11.6476",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOC7",
@@ -98,8 +98,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.6849",
-      "navDate": "20261229"
+      "latestNav": "11.6476",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOC8",
@@ -109,8 +109,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.9011",
-      "navDate": "20261229"
+      "latestNav": "10.8662",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE39",
@@ -131,8 +131,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.71",
-      "navDate": "20261230"
+      "latestNav": "10.73",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIOI6",
@@ -142,8 +142,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.7347",
-      "navDate": "20261229"
+      "latestNav": "9.733",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOI7",
@@ -153,8 +153,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.4957",
-      "navDate": "20261229"
+      "latestNav": "9.494",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOI8",
@@ -164,8 +164,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.4969",
-      "navDate": "20261229"
+      "latestNav": "9.4952",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE18",
@@ -175,8 +175,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.5964",
-      "navDate": "20261229"
+      "latestNav": "9.6147",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOP2",
@@ -186,8 +186,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.1756",
-      "navDate": "20261229"
+      "latestNav": "10.1864",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOP3",
@@ -197,8 +197,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.5833",
-      "navDate": "20261229"
+      "latestNav": "9.5934",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOP4",
@@ -208,8 +208,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.1749",
-      "navDate": "20261229"
+      "latestNav": "10.1856",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOP5",
@@ -219,8 +219,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.5834",
-      "navDate": "20261229"
+      "latestNav": "9.5935",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE04",
@@ -230,8 +230,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.4661",
-      "navDate": "20261229"
+      "latestNav": "13.468",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDO26",
@@ -241,8 +241,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.5473",
-      "navDate": "20261230"
+      "latestNav": "13.5107",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DDO27",
@@ -252,8 +252,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.5612",
-      "navDate": "20261230"
+      "latestNav": "12.5273",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DDA01",
@@ -263,8 +263,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "20.4",
-      "navDate": "20261230"
+      "latestNav": "20.35",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIE05",
@@ -274,8 +274,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13",
-      "navDate": "20261229"
+      "latestNav": "12.92",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDA01",
@@ -285,8 +285,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.4",
-      "navDate": "20261230"
+      "latestNav": "11.33",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIA01",
@@ -296,8 +296,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "15.42",
-      "navDate": "20261229"
+      "latestNav": "15.33",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIA02",
@@ -307,8 +307,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "14.15",
-      "navDate": "20261229"
+      "latestNav": "14.16",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIA03",
@@ -318,8 +318,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "7.36",
-      "navDate": "20261229"
+      "latestNav": "7.48",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDO18",
@@ -329,8 +329,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.32",
-      "navDate": "20261230"
+      "latestNav": "8.29",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DDO36",
@@ -340,8 +340,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "20.53",
-      "navDate": "20261230"
+      "latestNav": "20.5",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIOFU",
@@ -351,8 +351,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.459",
-      "navDate": "20261229"
+      "latestNav": "13.4209",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOFV",
@@ -362,8 +362,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.1672",
-      "navDate": "20261229"
+      "latestNav": "11.1355",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOFW",
@@ -373,8 +373,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.4589",
-      "navDate": "20261229"
+      "latestNav": "13.4207",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOFX",
@@ -384,8 +384,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.1665",
-      "navDate": "20261229"
+      "latestNav": "11.1348",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOFY",
@@ -395,8 +395,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.7746",
-      "navDate": "20261229"
+      "latestNav": "10.7443",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE02",
@@ -406,8 +406,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.9673",
-      "navDate": "20261229"
+      "latestNav": "12.9399",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB2",
@@ -417,8 +417,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.31",
-      "navDate": "20261229"
+      "latestNav": "12.28",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB3",
@@ -428,8 +428,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.8",
-      "navDate": "20261229"
+      "latestNav": "10.78",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB4",
@@ -439,8 +439,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.8",
-      "navDate": "20261229"
+      "latestNav": "10.78",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB5",
@@ -450,8 +450,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "12.08",
-      "navDate": "20261229"
+      "latestNav": "12.05",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE81",
@@ -461,8 +461,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.8",
-      "navDate": "20261229"
+      "latestNav": "10.83",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOI3",
@@ -472,8 +472,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "15.13",
-      "navDate": "20261229"
+      "latestNav": "15.14",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOI4",
@@ -483,8 +483,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "15.13",
-      "navDate": "20261229"
+      "latestNav": "15.14",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOI5",
@@ -494,8 +494,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.43",
-      "navDate": "20261229"
+      "latestNav": "11.44",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOI6",
@@ -505,8 +505,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "14.7182",
-      "navDate": "20261229"
+      "latestNav": "14.7199",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE23",
@@ -516,8 +516,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.52",
-      "navDate": "20261229"
+      "latestNav": "13.73",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE22",
@@ -527,8 +527,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "15.01",
-      "navDate": "20261229"
+      "latestNav": "15.24",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE21",
@@ -538,8 +538,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.59",
-      "navDate": "20261229"
+      "latestNav": "13.63",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE25",
@@ -549,8 +549,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.43",
-      "navDate": "20261229"
+      "latestNav": "13.56",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE24",
@@ -560,8 +560,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.2",
-      "navDate": "20261229"
+      "latestNav": "12.13",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE17",
@@ -571,8 +571,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.8066",
-      "navDate": "20261229"
+      "latestNav": "13.8004",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDE02",
@@ -582,8 +582,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "14.2",
-      "navDate": "20261230"
+      "latestNav": "14.21",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIE18",
@@ -593,8 +593,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.29",
-      "navDate": "20261229"
+      "latestNav": "11.22",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE19",
@@ -604,8 +604,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.02",
-      "navDate": "20261229"
+      "latestNav": "11.05",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDE04",
@@ -615,8 +615,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.39",
-      "navDate": "20261230"
+      "latestNav": "13.3",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIE09",
@@ -626,8 +626,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.9915",
-      "navDate": "20261229"
+      "latestNav": "8.9817",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB5",
@@ -637,8 +637,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.6856",
-      "navDate": "20261229"
+      "latestNav": "10.6879",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB6",
@@ -648,8 +648,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.9817",
-      "navDate": "20261229"
+      "latestNav": "9.9838",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB7",
@@ -659,8 +659,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "10.4977",
-      "navDate": "20261229"
+      "latestNav": "10.4921",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOB8",
@@ -670,8 +670,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "9.7985",
-      "navDate": "20261229"
+      "latestNav": "9.7932",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOC1",
@@ -681,8 +681,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "14.14",
-      "navDate": "20261229"
+      "latestNav": "14.22",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOC2",
@@ -692,8 +692,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "JPY",
-      "latestNav": "151.83",
-      "navDate": "20261229"
+      "latestNav": "152.37",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE07",
@@ -703,8 +703,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "8.952",
-      "navDate": "20261229"
+      "latestNav": "8.9682",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDA01",
@@ -714,8 +714,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.36",
-      "navDate": "20261230"
+      "latestNav": "11.35",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DDA02",
@@ -725,8 +725,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "7",
-      "navDate": "20261230"
+      "latestNav": "7.01",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIOJ1",
@@ -736,8 +736,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.38",
-      "navDate": "20261229"
+      "latestNav": "12.35",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOJ2",
@@ -747,8 +747,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.79",
-      "navDate": "20261229"
+      "latestNav": "10.77",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOJ3",
@@ -758,8 +758,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.77",
-      "navDate": "20261229"
+      "latestNav": "10.75",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOJ4",
@@ -769,8 +769,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "12.48",
-      "navDate": "20261229"
+      "latestNav": "12.44",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOJ5",
@@ -780,8 +780,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "10.86",
-      "navDate": "20261229"
+      "latestNav": "10.83",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDEB3",
@@ -791,8 +791,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.46",
-      "navDate": "20261230"
+      "latestNav": "12.43",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIEB2",
@@ -802,19 +802,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.5476",
-      "navDate": "20261229"
-    },
-    {
-      "fundCode": "DIEB3",
-      "fundName": "富蘭克林華美10年期以上投資級美元金融債ETF基金",
-      "isinCode": "00986B",
-      "company": "富蘭克林華美投信",
-      "type": "境內基金",
-      "region": "境內",
-      "currency": "TWD",
-      "latestNav": "*",
-      "navDate": "20261229"
+      "latestNav": "9.5306",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOE0",
@@ -824,8 +813,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.26",
-      "navDate": "20261229"
+      "latestNav": "10.22",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOF1",
@@ -835,8 +824,19 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.13",
-      "navDate": "20261229"
+      "latestNav": "10.09",
+      "navDate": "20261230"
+    },
+    {
+      "fundCode": "DIOF2",
+      "fundName": "富蘭克林華美美國收益多重資產基金-新臺幣NA累積型",
+      "isinCode": "T4535C",
+      "company": "富蘭克林華美投信",
+      "type": "境內基金",
+      "region": "境內",
+      "currency": "TWD",
+      "latestNav": "10.22",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIA01",
@@ -847,7 +847,7 @@
       "region": "境內",
       "currency": "TWD",
       "latestNav": "19.41",
-      "navDate": "20261229"
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIA02",
@@ -857,8 +857,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.5895",
-      "navDate": "20261229"
+      "latestNav": "9.5874",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDA01",
@@ -868,8 +868,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "7.6",
-      "navDate": "20261230"
+      "latestNav": "7.57",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIA03",
@@ -879,8 +879,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.13",
-      "navDate": "20261229"
+      "latestNav": "10.09",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIA04",
@@ -890,8 +890,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.49",
-      "navDate": "20261229"
+      "latestNav": "10.48",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO34",
@@ -901,8 +901,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.7489",
-      "navDate": "20261229"
+      "latestNav": "10.7763",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO35",
@@ -912,8 +912,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.1449",
-      "navDate": "20261229"
+      "latestNav": "10.1708",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO36",
@@ -923,8 +923,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "10.6574",
-      "navDate": "20261229"
+      "latestNav": "10.6586",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO37",
@@ -934,8 +934,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "10.0924",
-      "navDate": "20261229"
+      "latestNav": "10.0936",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIE01",
@@ -945,8 +945,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.07",
-      "navDate": "20261229"
+      "latestNav": "10.99",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOD7",
@@ -956,8 +956,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.46",
-      "navDate": "20261229"
+      "latestNav": "12.35",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOD8",
@@ -967,8 +967,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.31",
-      "navDate": "20261229"
+      "latestNav": "10.22",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOD9",
@@ -978,8 +978,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "12.35",
-      "navDate": "20261229"
+      "latestNav": "12.22",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOE0",
@@ -989,8 +989,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "12.87",
-      "navDate": "20261229"
+      "latestNav": "12.74",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOE2",
@@ -1000,8 +1000,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "17.64",
-      "navDate": "20261229"
+      "latestNav": "17.66",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DDE02",
@@ -1011,8 +1011,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "272.41",
-      "navDate": "20261230"
+      "latestNav": "270.38",
+      "navDate": "20261231"
     },
     {
       "fundCode": "DIO73",
@@ -1022,8 +1022,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "10.89",
-      "navDate": "20261229"
+      "latestNav": "10.82",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO76",
@@ -1033,8 +1033,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.03",
-      "navDate": "20261229"
+      "latestNav": "8.98",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO79",
@@ -1044,8 +1044,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "9.03",
-      "navDate": "20261229"
+      "latestNav": "8.98",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIO74",
@@ -1055,8 +1055,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "USD",
-      "latestNav": "11.2",
-      "navDate": "20261229"
+      "latestNav": "11.13",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOF1",
@@ -1066,8 +1066,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "13.96",
-      "navDate": "20261229"
+      "latestNav": "13.93",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOF2",
@@ -1077,8 +1077,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.75",
-      "navDate": "20261229"
+      "latestNav": "11.63",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOF3",
@@ -1088,8 +1088,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "11.75",
-      "navDate": "20261229"
+      "latestNav": "11.63",
+      "navDate": "20261230"
     },
     {
       "fundCode": "DIOF4",
@@ -1099,8 +1099,8 @@
       "type": "境內基金",
       "region": "境內",
       "currency": "TWD",
-      "latestNav": "12.69",
-      "navDate": "20261229"
+      "latestNav": "12.66",
+      "navDate": "20261230"
     }
   ]
 }
